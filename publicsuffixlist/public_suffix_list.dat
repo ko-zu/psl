@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-12-03_07-50-19_UTC
-// COMMIT: 1d6c7c89ac79168a6a35567630b1f4ee17fe5755
+// VERSION: 2026-12-04_14-00-15_UTC
+// COMMIT: ac5bc7fb4ad642a1911190bed1d4d059e7db1ed0
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -12592,6 +12592,10 @@ bearly.sh
 // Submitted by Hazel Cora <hazy@besties.house>
 pages.gay
 
+// BigScoots : https://www.bigscoots.com/
+// Submitted by Justin Catello <security@bigscoots.com>
+bigscoots-staging.com
+
 // BinaryLane : http://www.binarylane.com
 // Submitted by Nathan O'Sullivan <nathan@mammoth.com.au>
 bnr.la
@@ -13109,6 +13113,10 @@ mybox.page
 dfirma.pl
 dkonto.pl
 you2.pl
+
+// DigiBuffer Private Limited : https://digibuffer.com
+// Submitted by DigiBuffer <abuse@digicompute.app>
+digicompute.dev
 
 // DigitalOcean App Platform : https://www.digitalocean.com/products/app-platform/
 // Submitted by Braxton Huggins <psl-maintainers@digitalocean.com>
@@ -13876,7 +13884,9 @@ e2b.app
 // Submitted by Koen Rouwhorst <security@framer.com>
 framer.ai
 framer.app
+frmr.app
 framercanvas.com
+framersandbox.com
 framer.media
 framer.photos
 framer.website
@@ -14262,7 +14272,7 @@ hepforge.org
 // Hercules : https://hercules.app
 // Submitted by Brendan Falk <security@hercules.app>
 onhercules.app
-hercules-app.com
+*.hercules.cloud
 hercules-dev.com
 
 // here.now : https://here.now/
@@ -14628,6 +14638,10 @@ khplay.nl
 // Kapsi : https://kapsi.fi
 // Submitted by Tomi Juntunen <erani@kapsi.fi>
 kapsi.fi
+
+// Kargocommerce S.A.S. : https://kargodrop.com
+// Submitted by Lyonel Pierce <soporte@kargodrop.com>
+kgdrop.com
 
 // KataBump : https://katabump.com
 // Submitted by Thibault Lapeyre <contact@katabump.com>
@@ -16909,6 +16923,12 @@ yandexcloud.net
 storage.yandexcloud.net
 website.yandexcloud.net
 sourcecraft.site
+
+// Yave networks : https://yave.net
+// Submitted by Yave Networks <support@yave.net>
+html2site.com
+c-om.kr
+c-om.us
 
 // YesCourse Pty Ltd : https://yescourse.com
 // Submitted by Atul Bhouraskar <atul@yescourse.com>
