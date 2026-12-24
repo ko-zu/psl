@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-12-21_22-43-41_UTC
-// COMMIT: d729554e29b6cf14f822b83daea8bcfd79b81df3
+// VERSION: 2026-12-23_14-22-00_UTC
+// COMMIT: fb7b2f6c14cfb03225337305b59adbc9a0fadc1e
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -13014,6 +13014,10 @@ feste-ip.net
 knx-server.net
 static-access.net
 
+// Cosmic Rocks Ltd. : https://merka.space
+// Submitted by Cosmic Rocks Security <security@merka.space>
+merka.space
+
 // Craft Docs Ltd : https://www.craft.do/
 // Submitted by Zsombor Fuszenecker <security@craft.do>
 craft.me
@@ -13024,6 +13028,7 @@ realm.cz
 
 // Crescendo Lab : https://agentlab.cresclab.com/
 // Submitted by Crescendo Lab Security <security@agentlab.run>
+hosting.agentlab.page
 hosting.agentlab.run
 
 // CTFd : https://ctfd.io/
@@ -14786,6 +14791,10 @@ kiloapps.io
 kinghost.net
 uni5.net
 
+// Kleap Technologies SA : https://kleap.co
+// Submitted by Eliott Dupuy <security@kleap.io>
+kleap.io
+
 // Kliv : https://kliv.dev
 // Submitted by Anders Olsson <security@kliv.dev>
 kliv.site
@@ -15040,6 +15049,10 @@ hb.cldmail.ru
 mailerpage.io
 subscribepage.io
 
+// MAJORISO Inc. : https://www.majoriso.com/
+// Submitted by MAJORISO Security <security@onmajoriso.com>
+onmajoriso.com
+
 // MathWorks : https://www.mathworks.com/
 // Submitted by Emily Reed <psl-maintainers@groups.mathworks.com>
 matlab.cloud
@@ -15070,6 +15083,10 @@ mediatech.dev
 // Medicom Health : https://medicomhealth.com
 // Submitted by Michael Olson <molson@medicomhealth.com>
 hra.health
+
+// MEDO : https://appmedo.com
+// Submitted by MEDO <admin@medo.dev>
+appmedo.com
 
 // MedusaJS, Inc : https://medusajs.com/
 // Submitted by Stevche Radevski <engineering@medusajs.com>
@@ -15699,9 +15716,11 @@ opencraft.hosting
 
 // OpenHost : https://registry.openhost.uk
 // Submitted by OpenHost Registry Team <support@openhost.uk>
+co.cv
 16-b.it
 32-b.it
 64-b.it
+pride.moe
 
 // OpenResearch GmbH : https://openresearch.com/
 // Submitted by Philipp Schmid <ops@openresearch.com>
@@ -15842,6 +15861,10 @@ pley.games
 // Submitted by Plurabase Security <abuse@plurabase.com>
 plurabase.app
 
+// Poehali : https://poehali.dev
+// Submitted by Daniil Iarotskii <abuse@poehali.dev>
+poehali.ws
+
 // Popcan : https://popcan.app/
 // Submitted by Jonas Danila <security@cans.page>
 cans.page
@@ -15868,6 +15891,10 @@ httpbin.org
 // prequalifyme.today : https://prequalifyme.today
 // Submitted by DeepakTiwari deepak@ivylead.io
 prequalifyme.today
+
+// PreviewShip : https://previewship.com
+// Submitted by PreviewShip Security <security@previewship.net>
+previewship.net
 
 // prgmr.com : https://prgmr.com/
 // Submitted by Sarah Newman <owner@prgmr.com>
@@ -16043,6 +16070,10 @@ rhcloud.com
 // Redgate Software : https://red-gate.com
 // Submitted by Andrew Farries <andrew.farries@red-gate.com>
 instances.spawn.cc
+
+// Redo : https://redo.com
+// Submitted by Redo Security <security@redo.com>
+apps.redo.cloud
 
 // Redpanda Data : https://redpanda.com
 // Submitted by Infrastructure Team <security@redpanda.com>
@@ -16316,10 +16347,6 @@ schokokeks.net
 gov.scot
 service.gov.scot
 mygov.scot
-
-// Scry Security : http://www.scrysec.com
-// Submitted by Shante Adam <shante@skyhat.io>
-scrysec.com
 
 // Scrypted : https://scrypted.app
 // Submitted by Koushik Dutta <public-suffix-list@scrypted.app>
